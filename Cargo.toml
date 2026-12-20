@@ -26,11 +26,15 @@ log = "0.4.29"
 rbx_binary = { version = "3.0.0", features = ["serde"] }
 rbx_xml = "3.0.0"
 relative-path = { version = "2.0.1", features = ["serde"] }
-reqwest = { version = "0.13.3", default-features = false, features = [
-  "gzip",
-  "multipart",
-  "rustls",
-] }
+reqwest = {
+  version = "0.13.3",
+  default-features = false,
+  features = [
+    "gzip",
+    "multipart",
+    "rustls",
+  ]
+}
 resvg = "0.47.0"
 roblox_install = "1.0.0"
 schemars = "1.2.1"
